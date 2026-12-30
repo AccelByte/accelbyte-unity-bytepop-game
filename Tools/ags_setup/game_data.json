@@ -1,0 +1,42 @@
+{
+  "currency": { "code": "COIN", "name": "Byte Coins" },
+  "store": { "title": "Byte Pop Shop", "category": "/bytepop-shop", "region": "US", "language": "en" },
+  "items": [
+    { "sku": "bytepop_hammer", "type": "INGAMEITEM", "title": "Hammer Booster", "description": "Clear one goal tile without using a move.", "image": "hammer.png", "price": 100 },
+    { "sku": "bytepop_coin", "type": "COINS", "title": "Byte Coin", "image": "coin.png" },
+    { "sku": "bytepop_hammer_x5", "type": "BUNDLE", "title": "Hammer Booster 5-Pack", "description": "Five Hammer Boosters. Each clears one goal tile without using a move.", "image": "hammer-x5.png", "price": 400, "contains": { "bytepop_hammer": 5 } },
+    { "sku": "bytepop_hammer_x2", "type": "BUNDLE", "title": "Hammer Booster 2-Pack", "description": "Two Hammer Boosters. Each clears one goal tile without using a move.", "image": "hammer-x2.png", "price": 150, "contains": { "bytepop_hammer": 2 } },
+    { "sku": "bytepop_hammer_x3", "type": "BUNDLE", "title": "Hammer Booster 3-Pack", "description": "Three Hammer Boosters. Each clears one goal tile without using a move.", "image": "hammer-x3.png", "price": 250, "contains": { "bytepop_hammer": 3 } },
+    { "sku": "bytepop_starter_bundle", "type": "BUNDLE", "title": "Starter Bundle", "description": "100 coins + 1 hammer", "image": "starter-bundle.png", "price": 150, "contains": { "bytepop_coin": 100, "bytepop_hammer": 1 }, "level": { "comparison": "isLessThan", "value": 10 } },
+    { "sku": "bytepop_advanced_bundle", "type": "BUNDLE", "title": "Advanced Bundle", "description": "500 coins + 5 hammers", "image": "advanced-bundle.png", "price": 750, "contains": { "bytepop_coin": 500, "bytepop_hammer": 5 }, "level": { "comparison": "isGreaterThanOrEqual", "value": 10 } }
+  ],
+  "display": { "name": "bytepop-shop", "title": "Byte Pop Shop" },
+  "sections": [
+    { "name": "bytepop-shop-base", "title": "Byte Pop Shop", "items": ["bytepop_hammer"] },
+    { "name": "bytepop-shop-weekly", "title": "Weekly Specials", "items": ["bytepop_hammer_x5", "bytepop_hammer_x2", "bytepop_hammer_x3"], "rotateDays": 7 },
+    { "name": "bytepop-targeted-bundles", "title": "Level Offers", "items": ["bytepop_starter_bundle", "bytepop_advanced_bundle"] }
+  ],
+  "levelStatistic": "bytepop-current-level",
+  "statistics": [
+    { "code": "bytepop-current-level", "incrementOnly": false },
+    { "code": "bytepop-level-completed", "incrementOnly": true },
+    { "code": "bytepop-tiles-popped", "incrementOnly": true },
+    { "code": "bytepop-yellow-popped", "incrementOnly": true },
+    { "code": "bytepop-gold-popped", "incrementOnly": true }
+  ],
+  "weeklyReset": { "day": 1, "time": "00:00" },
+  "cycle": { "name": "bytepop-weekly", "statistics": ["bytepop-level-completed", "bytepop-tiles-popped", "bytepop-yellow-popped", "bytepop-gold-popped"] },
+  "reward": { "code": "bytepop-level-win", "description": "75 coins for each new level", "statistic": "bytepop-level-completed", "item": "bytepop_coin", "quantity": 75 },
+  "challenge": {
+    "code": "bytepop-weekly-star-sprint",
+    "name": "Weekly Star Sprint",
+    "description": "One weekly Byte Pop goal, picked at random",
+    "rewardItem": "bytepop_coin",
+    "goals": [
+      { "code": "bytepop-event-byte-sprint", "name": "Byte Sprint", "description": "Complete 3 levels this week", "statistic": "bytepop-level-completed", "target": 3, "coins": 50 },
+      { "code": "bytepop-event-color-rush", "name": "Color Rush", "description": "Collect 20 yellow Bytes", "statistic": "bytepop-yellow-popped", "target": 20, "coins": 100 },
+      { "code": "bytepop-event-golden-bytes", "name": "Golden Bytes", "description": "Collect 15 gold Bytes", "statistic": "bytepop-gold-popped", "target": 15, "coins": 150 }
+    ]
+  },
+  "featuredEvent": { "record": "bytepop-featured-event", "challenge": "bytepop-weekly-star-sprint" }
+}

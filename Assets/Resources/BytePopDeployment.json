@@ -1,0 +1,38 @@
+{
+  "namespaceId": "gamedevex-bytepop",
+  "currency": "COIN",
+  "hammerSku": "bytepop_hammer",
+  "category": "/bytepop-shop",
+  "display": "bytepop-shop",
+  "baseSection": "bytepop-shop-base",
+  "challenge": "bytepop-weekly-star-sprint",
+  "featuredRecord": "bytepop-featured-event",
+  "levelReward": "bytepop-level-win",
+  "wins": "bytepop-level-completed",
+  "tiles": "bytepop-tiles-popped",
+  "yellowPopped": "bytepop-yellow-popped",
+  "goldPopped": "bytepop-gold-popped",
+  "currentLevel": "bytepop-current-level",
+  "starterSku": "bytepop_starter_bundle",
+  "advancedSku": "bytepop_advanced_bundle",
+  "nativeCoinSku": "bytepop_coins_1000",
+  "appleCoinProduct": "bytepop_coins_1000",
+  "googleCoinProduct": "bytepop_coins_1000",
+  "nativeIapEnabled": false,
+  "appleProducts": [
+    "bytepop_starter_bundle",
+    "bytepop_advanced_bundle"
+  ],
+  "googleProducts": [
+    "bytepop_starter_bundle",
+    "bytepop_advanced_bundle"
+  ],
+  "cloudSave": "bytepop-progress",
+  "settingsRecord": "bytepop-settings",
+  "privacyPolicyUrl": "https://accelbyte.io/privacy-policy",
+  "termsTag": "terms",
+  "privacyPolicyTag": "privacy",
+  "playerTwoStepEnabled": false,
+  "fallbackRegion": "US",
+  "fallbackLanguage": "en"
+}

@@ -1,0 +1,1 @@
+{"name":"BytePop.Runtime","rootNamespace":"BytePop","references":["BytePop.Domain","com.accelbyte.UnitySDK","Unity.ugui","Unity.InputSystem","Unity.Purchasing"]}

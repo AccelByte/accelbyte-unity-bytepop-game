@@ -1,0 +1,78 @@
+# Unity generated data
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/ExportedObj/
+/MemoryCaptures/
+/Recordings/
+/Local/
+
+# IDE caches and generated project files (keep .vsconfig as shared setup)
+.vs/
+.idea/
+.consulo/
+.gradle/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.booproj
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.svd
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Builds, exports, logs, and crash reports
+*.apk
+*.aab
+*.apks
+*.ipa
+*.app
+*.unitypackage
+*.unitypackage.meta
+*.log
+*.stackdump
+sysinfo.txt
+mono_crash.*
+crashlytics-build.properties
+
+# Generated integrations and Addressables output
+/[Aa]ssets/AssetStoreTools*
+/[Aa]ssets/Plugins/Editor/JetBrains*
+/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+/[Aa]ssets/[Ss]treamingAssets/aa*
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local AGS settings and signing credentials; commit sanitized examples instead
+/Assets/Resources/AccelByteSDKConfig.json*
+/Assets/Resources/AccelByteSDKOAuthConfig.json*
+/Assets/Resources/AccelByteAnalyticsOAuthConfig.json*
+.env
+.env.*
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.mobileprovision
+*.p8
+*service-account*.json
+
+# Python caches
+__pycache__/
+*.pyc

@@ -1,0 +1,88 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 63496c7b06db38c4caf45d17a1cd65bd, type: 3}
+  m_Name: BytePopAudioLibrary
+  m_EditorClassIdentifier: BytePop.Runtime::BytePop.AudioLibrary
+  music: {fileID: 5727705812269534936, guid: 435a74ecbd568b8438aa7fe9ba08f3dc, type: 2}
+  effects: {fileID: -2271197598687126104, guid: 435a74ecbd568b8438aa7fe9ba08f3dc, type: 2}
+  menuLoop: {fileID: 8300000, guid: 20671052cc86194459e2fa5a65d84125, type: 3}
+  playLoop: {fileID: 8300000, guid: 9ac965daf8489e741b7f9a69c0e5e086, type: 3}
+  musicVolume: 0.22
+  cues:
+  - effect: 0
+    clip: {fileID: 8300000, guid: dd4e9797a65021142b979fc41c8cee07, type: 3}
+    volume: 0.18
+    pitch: 1
+  - effect: 1
+    clip: {fileID: 8300000, guid: e2339ec801b0d164ea23b6fc0b1f389b, type: 3}
+    volume: 0.18
+    pitch: 1
+  - effect: 2
+    clip: {fileID: 8300000, guid: f133f271b34b7554e93dd34c4896ac61, type: 3}
+    volume: 0.18
+    pitch: 1
+  - effect: 3
+    clip: {fileID: 8300000, guid: b2971dfdf49121341ac96bceb71a24cb, type: 3}
+    volume: 0.18
+    pitch: 1
+  - effect: 4
+    clip: {fileID: 8300000, guid: 323bd72d26866a34f9d06d2f64bfd14d, type: 3}
+    volume: 0.34
+    pitch: 1
+  - effect: 5
+    clip: {fileID: 8300000, guid: 4bf86033e5f92274e8ffed25b2f82050, type: 3}
+    volume: 0.34
+    pitch: 1
+  - effect: 6
+    clip: {fileID: 8300000, guid: b09ea20f46711c342b498b1c83684c97, type: 3}
+    volume: 0.34
+    pitch: 1
+  - effect: 7
+    clip: {fileID: 8300000, guid: b3a7f1012fb8bde47a0d5b6d13d29445, type: 3}
+    volume: 0.34
+    pitch: 1
+  - effect: 8
+    clip: {fileID: 8300000, guid: 6acad46de21e8a34f810d107bb2795ba, type: 3}
+    volume: 0.34
+    pitch: 1
+  - effect: 9
+    clip: {fileID: 8300000, guid: 0fb6370ba60aabd489f9acd3b13ac342, type: 3}
+    volume: 0.34
+    pitch: 1
+  - effect: 10
+    clip: {fileID: 8300000, guid: 7edc3f8b931ec6e4ea303c52242f2d69, type: 3}
+    volume: 0.34
+    pitch: 1
+  - effect: 11
+    clip: {fileID: 8300000, guid: 68ee7db8939c61744bb976a024bc59ff, type: 3}
+    volume: 0.34
+    pitch: 1
+  - effect: 12
+    clip: {fileID: 8300000, guid: 11da7b3fcfb320c4dac2a9787b6f83ec, type: 3}
+    volume: 0.34
+    pitch: 1
+  - effect: 13
+    clip: {fileID: 8300000, guid: 4aa5e7b04a8b8fd4c953ee7320f92708, type: 3}
+    volume: 0.34
+    pitch: 1
+  - effect: 14
+    clip: {fileID: 8300000, guid: e37ab013f3bfc544fb21af30e9dc7c40, type: 3}
+    volume: 0.34
+    pitch: 1
+  - effect: 15
+    clip: {fileID: 8300000, guid: 89e292e9bd561ac44bb59a7669bbc45c, type: 3}
+    volume: 0.34
+    pitch: 1
+  - effect: 16
+    clip: {fileID: 8300000, guid: 2951ddac83fb2744d9918c8f6bb9bf4d, type: 3}
+    volume: 0.34
+    pitch: 1

@@ -1,0 +1,7 @@
+{
+  "name": "BytePop.PackageRecovery.Editor",
+  "rootNamespace": "BytePop.Editor",
+  "references": [],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": true
+}

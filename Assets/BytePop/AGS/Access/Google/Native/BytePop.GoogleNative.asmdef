@@ -1,0 +1,11 @@
+{
+  "name": "BytePop.GoogleNative",
+  "references": [
+    "BytePop.Runtime",
+    "com.accelbyte.UnitySDK",
+    "com.AccelByte.GoogleExtension"
+  ],
+  "includePlatforms": [
+    "Android"
+  ]
+}

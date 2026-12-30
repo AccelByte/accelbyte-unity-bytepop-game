@@ -1,0 +1,1 @@
+{"name":"BytePop.Editor","references":["BytePop.Runtime","BytePop.Domain","Unity.ugui","Unity.InputSystem","AppleAuth.Editor"],"includePlatforms":["Editor"]}

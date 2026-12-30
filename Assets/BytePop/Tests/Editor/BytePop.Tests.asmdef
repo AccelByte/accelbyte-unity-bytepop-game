@@ -1,0 +1,1 @@
+{"name": "BytePop.Tests", "references": ["BytePop.Domain", "BytePop.Runtime", "com.accelbyte.UnitySDK", "Unity.ugui", "Unity.Purchasing"], "includePlatforms": ["Editor"], "optionalUnityReferences": ["TestAssemblies"]}

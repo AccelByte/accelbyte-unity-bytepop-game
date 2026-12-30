@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c1c917166ae40546b52dc81c4fb1700, type: 3}
+  m_Name: BytePopTheme
+  m_EditorClassIdentifier: BytePop.Runtime::BytePop.BytePopTheme
+  font: {fileID: 12800000, guid: 0fee6189b64a44da8af2755a6ea5b84a, type: 3}
+  displayFont: {fileID: 12800000, guid: dca5eb8c8080406aa164605cf3ff8fee, type: 3}
+  switchOn: {fileID: 21300008, guid: 50367469cf50493caf9c93d0b3589f15, type: 3}
+  switchOff: {fileID: 21300010, guid: 50367469cf50493caf9c93d0b3589f15, type: 3}
+  knob: {fileID: 21300012, guid: 50367469cf50493caf9c93d0b3589f15, type: 3}
+  gold: {fileID: 21300006, guid: 4bdcd95012b74a10bb3077c119e749b3, type: 3}
+  blue: {fileID: 21300006, guid: 50367469cf50493caf9c93d0b3589f15, type: 3}
+  avatar: {fileID: 21300000, guid: db5c34af058a400da41929b2ee293502, type: 3}
+  avatarMask: {fileID: 2100000, guid: 58cdbeec93764535a046b15808e80b40, type: 2}
+  music: {fileID: 21300004, guid: 14b3cf7a483946a598bd65c61e101917, type: 3}
+  effects: {fileID: 21300006, guid: 14b3cf7a483946a598bd65c61e101917, type: 3}
+  ink: {r: 0.09, g: 0.13, b: 0.37, a: 1}
+  muted: {r: 0.5, g: 0.57, b: 0.64, a: 1}
+  error: {r: 0.78, g: 0.34, b: 0.38, a: 1}
+  primaryShadow: {r: 0.13, g: 0.55, b: 0.31, a: 1}
+  destructiveShadow: {r: 0.78, g: 0.3, b: 0.36, a: 1}
+  panelRadius: 18
+  modalRadius: 25
+  buttonRadius: 13
+  cardRadius: 12
+  accountEmail: {fileID: 21300002, guid: b2cc993e45ea4dde8e941a2154e6450b, type: 3}
+  accountLink: {fileID: 21300004, guid: b2cc993e45ea4dde8e941a2154e6450b, type: 3}
+  accountBook: {fileID: 21300026, guid: a16763a82cf22ef478180e64ec1200fc, type: 3}
+  accountPerson: {fileID: 21300020, guid: a16763a82cf22ef478180e64ec1200fc, type: 3}
+  accountVerified: {fileID: 21300010, guid: b2cc993e45ea4dde8e941a2154e6450b, type: 3}
+  accountEye: {fileID: 21300006, guid: b2cc993e45ea4dde8e941a2154e6450b, type: 3}
+  itemPlaceholder: {fileID: 21300022, guid: b2cc993e45ea4dde8e941a2154e6450b, type: 3}
+  shopAwning: {fileID: 21300000, guid: e20e8e4d0d4527b349f3183a490554c8, type: 3}
+  coinBundleArt: {fileID: 21300030, guid: a16763a82cf22ef478180e64ec1200fc, type: 3}
+  playIcon: {fileID: 21300016, guid: a16763a82cf22ef478180e64ec1200fc, type: 3}
+  mascotBurst: {fileID: 2800000, guid: ba0fae2603934c9aa45ffbf34d9a4901, type: 3}
+  loginMascot: {fileID: 21300004, guid: e4043450b19c42118a87b9072a47a60c, type: 3}
+  navigationPlate: {fileID: 21300004, guid: e20e8e4d0d4527b349f3183a490554c8, type: 3}
+  homeMascot: {fileID: 21300002, guid: e4043450b19c42118a87b9072a47a60c, type: 3}
+  goldByte: {fileID: 21300000, guid: 99018cb0d00b4953a01d550dfa84c84e, type: 3}
+  rushIcon: {fileID: 21300002, guid: 99018cb0d00b4953a01d550dfa84c84e, type: 3}
+  challengeBackplate: {fileID: 21300000, guid: 5e1fc5c78cecc13a63af5cfb5e8c43d6, type: 3}
+  accountSecondary: {fileID: 21300010, guid: ef35f3966018cb34a8e1879f2348af3f, type: 3}
+  providerButton: {fileID: 21300000, guid: 55eaf47c59a34c0a91b0ef897e0ced28, type: 3}
+  primary: {fileID: 21300006, guid: ef35f3966018cb34a8e1879f2348af3f, type: 3}
+  destructive: {fileID: 21300008, guid: ef35f3966018cb34a8e1879f2348af3f, type: 3}
+  panel: {fileID: 21300000, guid: e0c4da2de1594053bc78c8c7c44dab50, type: 3}
+  modal: {fileID: 21300000, guid: e0c4da2de1594053bc78c8c7c44dab50, type: 3}
+  card: {fileID: 21300000, guid: df693c93be5c6d647a8b29027318926d, type: 3}
+  star: {fileID: 21300012, guid: a16763a82cf22ef478180e64ec1200fc, type: 3}
+  gift: {fileID: 21300012, guid: b2cc993e45ea4dde8e941a2154e6450b, type: 3}
+  device: {fileID: 21300000, guid: b2cc993e45ea4dde8e941a2154e6450b, type: 3}
+  warning: {fileID: 21300008, guid: b2cc993e45ea4dde8e941a2154e6450b, type: 3}
+  shop: {fileID: 21300018, guid: a16763a82cf22ef478180e64ec1200fc, type: 3}
+  game: {fileID: 21300024, guid: b2cc993e45ea4dde8e941a2154e6450b, type: 3}
+  celebration: {fileID: 21300014, guid: b2cc993e45ea4dde8e941a2154e6450b, type: 3}
+  sun: {fileID: 21300016, guid: b2cc993e45ea4dde8e941a2154e6450b, type: 3}
+  coin: {fileID: 21300006, guid: fe72209e583d1f4744ef03efe805fc59, type: 3}
+  hammer: {fileID: 21300000, guid: 9b28a52781de421da9f28e2a5bba5662, type: 3}

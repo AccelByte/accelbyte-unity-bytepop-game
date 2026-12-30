@@ -1,0 +1,12 @@
+{
+  "name": "BytePop.AppleNative",
+  "references": [
+    "BytePop.Runtime",
+    "AppleAuth",
+    "com.accelbyte.UnitySDK",
+    "com.AccelByte.AppleExtension"
+  ],
+  "includePlatforms": [
+    "iOS"
+  ]
+}
